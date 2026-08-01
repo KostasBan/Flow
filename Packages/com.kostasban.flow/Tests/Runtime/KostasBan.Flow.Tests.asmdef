@@ -1,0 +1,21 @@
+{
+  "name": "KostasBan.Flow.Tests",
+  "rootNamespace": "KostasBan.Flow.Tests",
+  "references": [
+    "KostasBan.Flow"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ],
+  "noEngineReferences": false
+}

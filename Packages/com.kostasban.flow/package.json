@@ -1,0 +1,25 @@
+{
+  "name": "com.kostasban.flow",
+  "version": "0.1.0",
+  "displayName": "Flow",
+  "description": "Application lifecycle, initialization, destination loading, and transition orchestration for Unity.",
+  "unity": "6000.0",
+  "license": "MIT",
+  "author": {
+    "name": "Kostas Banakakis"
+  },
+  "keywords": [
+    "application-lifecycle",
+    "initialization",
+    "loading",
+    "scene-management",
+    "transitions"
+  ],
+  "samples": [
+    {
+      "displayName": "Boot Sequence",
+      "description": "A minimal boot sequence with progress, simulated failure, cancellation, and retry.",
+      "path": "Samples~/BootSequence"
+    }
+  ]
+}
